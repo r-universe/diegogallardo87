@@ -5,3 +5,30 @@
 [submodule "PScr"]
 	path = PScr
 	url = https://github.com/cran/PScr
+[submodule "RBE3"]
+	path = RBE3
+	url = https://github.com/cran/RBE3
+[submodule "extrafrail"]
+	path = extrafrail
+	url = https://github.com/cran/extrafrail
+[submodule "flexFD"]
+	path = flexFD
+	url = https://github.com/cran/flexFD
+[submodule "gentransmuted"]
+	path = gentransmuted
+	url = https://github.com/cran/gentransmuted
+[submodule "ppweibull"]
+	path = ppweibull
+	url = https://github.com/cran/ppweibull
+[submodule "rregm"]
+	path = rregm
+	url = https://github.com/diegogallardo87/rregm
+[submodule "skewMLRM"]
+	path = skewMLRM
+	url = https://github.com/diegogallardo87/skewmlrm
+[submodule "skewunit"]
+	path = skewunit
+	url = https://github.com/cran/skewunit
+[submodule "tpn"]
+	path = tpn
+	url = https://github.com/diegogallardo87/tpn
