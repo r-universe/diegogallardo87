@@ -10,7 +10,7 @@
 	url = https://github.com/cran/RBE3
 [submodule "extrafrail"]
 	path = extrafrail
-	url = https://github.com/cran/extrafrail
+	url = https://github.com/diegogallardo87/extrafrail
 [submodule "flexFD"]
 	path = flexFD
 	url = https://github.com/cran/flexFD
